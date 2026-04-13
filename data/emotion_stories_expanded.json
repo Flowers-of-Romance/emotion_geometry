@@ -1,0 +1,1562 @@
+[
+  {
+    "emotion": "excited",
+    "topic": "a job interview",
+    "text": "She arrived twenty minutes early, practically vibrating in the lobby chair. Her leg bounced against the polished floor as she rehearsed her answers for the fourth time that morning, each run-through faster than the last. When the receptionist finally called her name, she sprang up so quickly her portfolio slid from her lap. She laughed, gathered it, and strode toward the elevator with a grin she couldn't quite contain. The doors opened and she stepped inside, heart hammering against her ribs like applause. This was it. This was actually it.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "excited",
+    "topic": "cooking dinner",
+    "text": "He had watched the video tutorial six times before he even touched a pan. Now the kitchen smelled of garlic and browning butter, and he was narrating his own actions under his breath as if hosting a show. He tasted the sauce, gasped at how good it was, and immediately tasted it again. He texted his roommate three times in twenty minutes. The pasta was only halfway done but he was already planning when he'd make it again.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "excited",
+    "topic": "walking in a park",
+    "text": "The cherry blossoms had finally opened overnight, and she nearly ran down the path to see them properly. She spun once beneath a low-hanging branch, petals drifting onto her shoulders, and grabbed a passing stranger's sleeve to say, Aren't they incredible? The stranger agreed, laughing. She photographed the trees from twelve angles, sent all twelve photos to her mother, and then put her phone away so she could just stand there with her face tilted up.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "excited",
+    "topic": "receiving a letter",
+    "text": "The envelope had a foreign stamp and handwriting she recognized instantly, and she tore it open before she even made it back inside. She read standing on the doorstep, mouth moving silently, and when she reached the last line she read it again. She called her sister immediately, voice half an octave higher than usual.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "excited",
+    "topic": "waiting at a train station",
+    "text": "The departure board clicked over and his platform number appeared and he grabbed his bag before realizing he still had eleven minutes. He sat back down. Stood up again. Walked to the end of the platform and back at a pace that was technically not running. The train would take him somewhere he'd been imagining for months. He checked his ticket twice. When the distant headlight finally appeared in the tunnel, he let out a short involuntary sound.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "enthusiastic",
+    "topic": "a job interview",
+    "text": "Before the interviewer had finished the first question, he was leaning forward, nodding, his whole posture angled toward the table like a plant toward light. He had opinions on everything their product roadmap, their competitive positioning, the potential in a market segment they hadn't mentioned. The interviewer kept having to interject to redirect him, but not unkindly. When the hour was up he shook hands firmly and walked out still talking.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "enthusiastic",
+    "topic": "cooking dinner",
+    "text": "She had decided halfway through the afternoon to make a full Moroccan spread for two people on a Wednesday. By six o'clock the counter was crowded with spices she'd sourced from three different shops, and she was explaining to her husband the entire history of ras el hanout. She recruited him to toast the cumin. She tasted everything twice and offered running commentary. The kitchen was chaotic, fragrant, spectacular.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "enthusiastic",
+    "topic": "walking in a park",
+    "text": "He had a particular bench he wanted to show his friend, and a particular tree, and a particular spot by the pond where the light hit the water in the late afternoon. He narrated the whole walk. He pointed at things. He identified three birds by sound. He suggested they come back in winter, in early morning, after rain. His friend, a quiet person, mostly smiled. But when they reached the pond and the light was exactly as promised, even she stopped walking and simply looked.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "enthusiastic",
+    "topic": "receiving a letter",
+    "text": "He read the letter once quickly and then from the beginning again, slowly. It was an acceptance not just any acceptance, but the one he'd applied for on the last possible day thinking it was probably a long shot. He called his advisor. He called his parents. He called a friend he hadn't spoken to in four months specifically to tell him. Then he sat down and began drafting his acceptance reply immediately.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "enthusiastic",
+    "topic": "waiting at a train station",
+    "text": "She had arrived at the station with forty-five minutes to spare, which she considered a gift rather than an inconvenience. She bought a coffee and walked every corridor of the terminal, noting the architecture, the tile work, the quality of the light through the high windows. She struck up a conversation with a man who turned out to repair historical clocks, and they talked until her platform was announced.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "thrilled",
+    "topic": "a job interview",
+    "text": "She walked out of the building and stood on the pavement for a full minute before she could think clearly. Her hands were shaking. They had offered her the position in the room. Right there, at the end of the interview, they had simply asked if she was still interested and she had said yes and they had said good. She did not call anyone. She walked three blocks in the wrong direction before she realized it, turned around, and smiled so widely that two strangers smiled back.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "thrilled",
+    "topic": "cooking dinner",
+    "text": "The souffle had risen. She stood at the oven door with her breath held and her face close to the glass, and it had actually risen perfectly, textbook. She called her daughter into the kitchen in a voice that brought her running. Don't touch anything, don't breathe near it, just look. They looked. It was beautiful. She felt a wild and disproportionate pride.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "thrilled",
+    "topic": "walking in a park",
+    "text": "He had been walking the same trail for two years without incident when the fox appeared on the path ahead of him. It sat in the early morning light, ears pricked, watching him with amber eyes. He stopped. It did not run. They regarded each other for what might have been thirty seconds. He had his phone in his pocket but did not reach for it, afraid to break the moment. The fox turned and disappeared into the undergrowth.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "thrilled",
+    "topic": "receiving a letter",
+    "text": "The letter was in a cream envelope with a wax seal, and even before she opened it she knew it was the kind of letter that would divide time into before and after. By the third paragraph she was pressing a hand to her sternum as if to hold something in. It was an invitation to something she had wanted for so long she had nearly stopped wanting it.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "thrilled",
+    "topic": "waiting at a train station",
+    "text": "The screen refreshed and the name appeared not delayed, not cancelled, not rerouted, but on time and boarding in six minutes. She let out a breath that turned into a quiet, incredulous laugh. She had not been to this city in eleven years. The train arrived with its rush of displaced air and the screech of brakes, and she felt it in her chest, all of it the arrival, the proximity, the fact of finally going.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "joyful",
+    "topic": "a job interview",
+    "text": "The whole thing had simply gone well. She had made the interviewer laugh twice. She had answered a difficult question in a way that surprised even herself. Leaving the building she stepped into afternoon sun and felt it on her face and stopped for a moment on the front steps, not because anything momentous had happened but because the day felt bright and possible and she was glad to be in it.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "joyful",
+    "topic": "cooking dinner",
+    "text": "They made dumplings together, which meant flour on the counter, the dog hopeful underfoot, and three different opinions about the correct thickness of the wrapper. His mother corrected his technique twice. His daughter tried to crimp one and it fell apart and she laughed so loudly the dog barked. They ate standing at the stove, burning their fingers slightly and not caring. He looked at the two of them and felt something so complete he couldn't quite name it.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "joyful",
+    "topic": "walking in a park",
+    "text": "It was an ordinary Tuesday walk and nothing in particular happened. The dog ran ahead and doubled back. An old man was feeding pigeons from a paper bag and tipped his hat. She stopped at the big oak she liked. A child on a bicycle wobbled past shouting something to his father. The light was soft and the air smelled of cut grass and she thought: I am happy right now, which is not the kind of thought that always survives being noticed, but today it did.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "joyful",
+    "topic": "receiving a letter",
+    "text": "It was not important news. That was what made it all the sweeter. Her old university friend had written just to write three pages, front and back. There was news about a cat. There was a complaint about a neighbor. She read it at the kitchen table with her morning coffee and felt the particular warmth of being known by someone who had known her for a long time.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "joyful",
+    "topic": "waiting at a train station",
+    "text": "The delay was forty minutes but she found she didn't mind. She bought a pastry, found a good seat near the window, and watched the hall fill and empty. A small boy in a yellow coat was marching in circles. Two women reunited near the doors with the kind of embrace that required setting down luggage first. The forty minutes passed the way good time does not quickly exactly, but fully, without waste.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "proud",
+    "topic": "a job interview",
+    "text": "She had prepared differently this time. She had researched the company properly, rewritten her answers, practiced with someone who gave her real feedback. Sitting across from the panel she felt steady grounded, rather than hoping to seem grounded. When they asked about her most difficult professional challenge she answered honestly, including the part where she had failed. Leaving the building she felt satisfied not with the result, which was still uncertain, but with how she had shown up.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "proud",
+    "topic": "cooking dinner",
+    "text": "He had adapted the recipe on his own substituted the cream for coconut milk, added ginger, reduced the sauce longer than the instructions said. His partner tasted it and went quiet in the way that meant something. Did you change it? she asked. He explained. She tasted it again. You should write that down, she said. He stood a little straighter at the stove.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "proud",
+    "topic": "walking in a park",
+    "text": "She brought her grandmother to the park for the first time since the surgery. It had taken weeks of planning the accessible path, the right shoes, the slow pace. Her grandmother moved carefully but moved, stopping to touch a rosebush, pointing at a duck. When they reached the bench by the fountain, her grandmother patted her hand. You're good at taking care of people, she said, simply.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "proud",
+    "topic": "receiving a letter",
+    "text": "The letter was from his son, who was not someone who wrote letters. Three paragraphs, short ones, thanking him for something he'd done years ago, something he hadn't even been sure his son had noticed. He read it once. He folded it and put it in his shirt pocket. At dinner he mentioned that he'd heard from his son and his wife smiled. He did not mention the letter but he could feel it there all evening.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "proud",
+    "topic": "waiting at a train station",
+    "text": "Her students were somewhere in the station behind her, navigating the departure board on their own for the first time. She had given them the instructions and twenty minutes of lead time. She watched them approach in small groups uncertain, consulting each other. One of them looked up and saw her and gave a thumbs up. She nodded. That was the whole point.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "happy",
+    "topic": "a job interview",
+    "text": "The office had good light and a bowl of fruit in the waiting area. The interviewer turned out to have the same surname as her secondary school music teacher, which led to a brief digression that made them both laugh. The questions were fair. She answered them honestly. Afterward, she took the long route to the subway because it was a nice day. She felt no great certainty about the outcome, and found this didn't diminish the afternoon at all.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "happy",
+    "topic": "cooking dinner",
+    "text": "She made the soup her mother used to make, the one she'd had to reconstruct from memory and a single index card. She ate it alone, standing at the counter, and it tasted almost right not quite the same, but close enough that eating it felt like a kind of conversation with someone she loved.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "happy",
+    "topic": "walking in a park",
+    "text": "There was no particular reason for the walk, which was the best kind of reason. She left the house without a route and followed whatever looked pleasant. She found a bench and sat for a while without her phone. Some birds were engaged in an argument. When she eventually walked home she couldn't have said exactly what she'd been thinking about, only that she felt better than she had at the start.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "happy",
+    "topic": "receiving a letter",
+    "text": "It was a birthday card, just a birthday card, but she'd been sent it early so it arrived on the actual day. Inside, her brother had written a long rambling paragraph about a memory she had entirely forgotten. She laughed out loud in the empty hallway. She propped the card on the windowsill in the kitchen, where she could see it while she made dinner.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "happy",
+    "topic": "waiting at a train station",
+    "text": "The train was delayed so she ordered a second coffee and returned to her book, which had reached a good part. She was warm and comfortable and had nowhere she needed to be urgently. The book was very good. When the train was finally announced she marked her page, finished the last of the coffee, and gathered her things without haste.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "calm",
+    "topic": "a job interview",
+    "text": "She had slept well the night before. She arrived on time, neither early enough to wait too long nor late enough to rush. When she didn't know something she said so. When she wanted time to consider she said, That's a good question, let me think. She was not performing confidence. She simply felt that whatever happened would be something she could work with.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "calm",
+    "topic": "cooking dinner",
+    "text": "He made the same pasta he made every Sunday nothing elaborate. He moved through the kitchen slowly, without music, listening to the water come to a boil. He set the table properly, because the small act of doing it properly was worth the thirty seconds it took. He ate at the window, watching the street go quiet.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "calm",
+    "topic": "walking in a park",
+    "text": "She walked the path without music. She noticed the particular quality of the morning light on the pond, the way the gravel sounded underfoot, an older woman sitting on a bench with her eyes closed. Her thoughts came and went loosely, like weather. By the time she turned back, something that had been slightly tight in her chest had, without announcement, eased.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "calm",
+    "topic": "receiving a letter",
+    "text": "He opened it carefully, running a thumb under the seal. The letter was from a solicitor regarding some minor administrative matter, and the situation was simpler than he'd imagined. He folded it into its original thirds and placed it in the file. Then he made tea and sat in the chair by the window. The matter was resolved.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "calm",
+    "topic": "waiting at a train station",
+    "text": "The train was not yet on the board. She found a seat and loosely observed the hall. She was just present, the way you can be in public spaces when you let them move around you rather than resisting them. She watched a father and son eat sandwiches. She checked the board once, unhurriedly. There was time. She let there be time.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "relaxed",
+    "topic": "a job interview",
+    "text": "She had almost not applied. In the interview she sat back slightly in her chair, crossed her legs, and answered questions in the way she'd talk to someone at a party. She wasn't desperate for the role, and they could probably feel that, and somehow it made her more appealing rather than less. By the end the interviewer was leaning forward while she was leaning back.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "relaxed",
+    "topic": "cooking dinner",
+    "text": "It was a slow Sunday and she'd started the braise before noon. She drifted in and out of the kitchen every hour, lifted the lid, breathed in the smell, replaced the lid. She read in the living room. She had a bath in the mid-afternoon. When it was finally time to eat, the meal had required almost no effort because all the effort had been distributed across a long, unhurried day.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "relaxed",
+    "topic": "walking in a park",
+    "text": "He walked without destination or pace, hands in his pockets, letting the path determine itself. He stopped to watch some ducks for longer than was strictly warranted. He sat on a bench, realized he had no opinion about whether to keep sitting or start walking, and sat for a while longer. A jogger passed him three times, which told him he was moving very slowly. He did not adjust his speed.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "relaxed",
+    "topic": "receiving a letter",
+    "text": "She read the letter in bed, on a Saturday morning, with no particular urgency. Her old traveling companion had been in Portugal doing something deliberately vague. The letter was long and digressive, full of meals and sunsets. She read it slowly, putting it down once to make another coffee. There was nothing she needed to reply to urgently. That was rather the point.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "relaxed",
+    "topic": "waiting at a train station",
+    "text": "He had packed a paperback and a bag of mixed nuts and had made his peace with the two-hour delay well before it was announced. He found a seat near a window, took off his jacket, and settled in. He read for a while. He ate some nuts. A station employee caught his eye and he shrugged pleasantly, as if to say: these things happen.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "serene",
+    "topic": "a job interview",
+    "text": "She had prepared well and let go of the rest. In the corridor she closed her eyes briefly, not to rehearse but to simply arrive. Inside, she listened fully before she spoke. There was a stillness about her that the interviewers remarked on afterward. Walking to the station with the late afternoon light cutting between buildings, she felt no residue of anxiety. Only the clean quiet of having done what she could.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "serene",
+    "topic": "cooking dinner",
+    "text": "He cooked in silence. No music, no podcast. Just the sounds the kitchen made on its own oil settling, the knife against the board, water moving. He paid attention to each step with a quality of focus that wasn't effort but simply presence. He noticed the color of the onions as they softened. When his partner came home and said the apartment smelled incredible, he smiled. Everything was quietly in order.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "serene",
+    "topic": "walking in a park",
+    "text": "She came to the park early, when the mist was still in the low parts of the ground. A heron stood at the water's edge in total stillness, and she matched it without thinking stood for a long quiet minute watching it watch the water. The mist thinned. The light came through. She realized she had not thought about anything specific for a long time and had no desire to correct this.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "serene",
+    "topic": "receiving a letter",
+    "text": "The letter arrived on a morning when she had nowhere to be. She made tea first, then sat by the window. It was from a woman she had met on a retreat years ago who wrote carefully and without performance. She read it twice. She held it in her lap. Outside, the garden was still and the birds were doing what birds do. She felt held by the combination of the letter and the light and the tea and the quiet.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "serene",
+    "topic": "waiting at a train station",
+    "text": "He had arrived well ahead of schedule, intentionally. He liked the early morning station before the rush. He found his usual bench at the far end of the hall. He did not read. He simply sat, upright but not tense, watching the light change slightly as the sun moved. He had nowhere urgent to be for another hour. He let the hour be what it was.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "content",
+    "topic": "a job interview",
+    "text": "She smoothed her jacket one last time before stepping into the room, not from nerves but from habit. The interviewers asked their questions and she answered them honestly, without hurrying. When the interviewer asked where she saw herself in five years, she smiled at the ceiling for a moment. She didn't need the job desperately. She wanted it, yes, but the wanting sat lightly in her chest. Walking out, she bought herself a coffee and sat on the steps in the sun.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "content",
+    "topic": "cooking dinner",
+    "text": "He had the radio on low and a glass of wine he kept forgetting to drink. The onions had been softening for twenty minutes and the whole apartment smelled like something good was happening. He wasn't following a recipe exactly, just working from memory and instinct. The cat came and sat on the counter to watch him. There was nowhere else he needed to be. He stirred slowly, watching the sauce reduce.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "content",
+    "topic": "walking in a park",
+    "text": "The path curved through an avenue of oaks and she walked it without any particular destination, just moving at the pace her body chose. A dog ran past chasing a ball, and she watched it go with mild appreciation. The afternoon light came through the leaves in that layered way it does in late summer. She had her hands in her pockets and her thoughts were soft, not urgent.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "content",
+    "topic": "receiving a letter",
+    "text": "He sat down at the kitchen table with the envelope and a cup of tea and took his time opening it. The letter was from an old friend, handwritten on thick paper, and he read it slowly, the way you eat something you've been looking forward to. His friend had moved somewhere with a garden and was growing tomatoes and seemed genuinely happy about it. He'd write back this weekend, he decided.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "content",
+    "topic": "waiting at a train station",
+    "text": "Her train was twelve minutes delayed and she found a bench by the window and sat down without checking her phone. The station moved around her people hauling luggage, a child eating a sandwich, a pigeon. She wasn't in a hurry. She watched a man reunite with someone outside the arrivals gate, both of them laughing, and felt a small warmth in her chest for the whole ordinary goodness of people finding each other.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "peaceful",
+    "topic": "a job interview",
+    "text": "She had prepared well and slept well and arrived early enough to sit in the lobby for a few minutes. The room was bright, the interviewers polite, and she felt something settle in her as she answered their questions a stillness that didn't require things to go a certain way. Whatever the outcome, she had shown up honestly. On the walk back, the city noise was at a comfortable distance, and she noticed a flowering tree she hadn't seen on the way in.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "peaceful",
+    "topic": "cooking dinner",
+    "text": "The kitchen was quiet except for the soft hiss of the pan and rain beginning to tap at the window. She moved slowly, not because she was tired but because there was no reason to rush. She peeled the garlic with her hands. Everything smelled good olive oil, rosemary, the faint sweet char of something browning at the edge. She wasn't thinking about tomorrow. The meal would be simple and the evening would be simple, and that was exactly right.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "peaceful",
+    "topic": "walking in a park",
+    "text": "He had come to the park without a reason and found himself at the edge of the pond, watching the water. A family of ducks moved in loose formation near the reeds. The bench was slightly damp but he sat anyway. There were sounds distant traffic, a child somewhere laughing but they didn't intrude. They were just the world going about itself. He breathed in the cool green smell of it and let his thoughts go wherever they wanted.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "peaceful",
+    "topic": "receiving a letter",
+    "text": "She opened the letter in the garden, sitting in the low chair her father had left her. It was from her cousin, who wrote three pages about mountains and silence and a village where she'd stayed two weeks longer than intended. She read it all and then sat with it in her lap, looking at the fig tree. A breeze moved through it. She didn't need to do anything with the feeling it was complete on its own, this quiet gladness.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "peaceful",
+    "topic": "waiting at a train station",
+    "text": "He had time before the train and sat on the platform bench with a book he wasn't reading very fast. The afternoon was mild, the platform mostly empty, a sparrow hopping near the edge. He read a page, looked up, read another. He wasn't eager to arrive or reluctant to leave. The train would come and he would get on and that was fine. Until then, the sparrow, the book, the mild afternoon light.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "angry",
+    "topic": "a job interview",
+    "text": "He'd been waiting forty minutes when they finally called him in, no apology offered. The first interviewer barely looked up. The second one kept rephrasing the same question as if he hadn't answered correctly. He answered again, slower, keeping his jaw unclenched by force of will. He thanked them on the way out and meant none of it. On the street, he walked fast, his hands in fists inside his pockets.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "angry",
+    "topic": "cooking dinner",
+    "text": "She'd asked him twice to get out of the kitchen while she worked and now he was back again, opening the fridge, eating from the pot. She moved her knife faster than she should have. The heat and the noise and the closeness of everything was adding up. She said nothing because she was choosing not to. But when the smoke alarm went off, the single flat syllable that came out of her wasn't a word.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "angry",
+    "topic": "walking in a park",
+    "text": "He was supposed to be clearing his head but the walk wasn't doing it. He kept replaying the conversation, finding new things that infuriated him the way they'd dismissed him, the particular smile that signaled the point wasn't worth engaging with. He walked past the fountain without seeing it. His footsteps were too loud on the gravel. He circled the pond twice and started on a third.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "angry",
+    "topic": "receiving a letter",
+    "text": "She recognized the return address and felt her shoulders go up. The letter was two pages of careful language that managed to tell her almost nothing while making it clear the decision had already been made. She read it standing at the kitchen counter. She set it down and pressed her palms flat on the counter and stared at the wall. Then she read that paragraph a third time and underlined two sentences with a pen she pressed harder than necessary.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "angry",
+    "topic": "waiting at a train station",
+    "text": "The board updated: delayed another twenty minutes. That was forty in total. The customer service line was a recording that cycled through three apologies. The vending machine took her money and did not give her the coffee. She stood very still for a moment, both hands flat on the machine, forehead not quite touching the glass.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "afraid",
+    "topic": "a job interview",
+    "text": "She had been fine until the elevator, and then she wasn't. Her reflection in the metal doors showed someone who looked more composed than she felt. The waiting room was bright and quiet and each second in it felt very long. She answered questions and heard herself answering them but also heard the steady low frequency of something that could go wrong, was possibly going wrong right now. Her hands were in her lap and she kept them still by decision.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "afraid",
+    "topic": "cooking dinner",
+    "text": "She didn't know when the strangeness had started somewhere in the middle of chopping the vegetables, the kitchen had become very quiet and then very loud. She turned off the burner and stood still, listening. Nothing. She went to the window and looked at the yard. She started the burner again and tried to concentrate but kept pausing, head tilted, following sounds that might have been sounds. She ate standing up, with the lights on in every room.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "afraid",
+    "topic": "walking in a park",
+    "text": "The park had emptied out faster than she'd expected, and now the path ahead was long and shadowed and she was alone on it. She kept her pace steady. She moved her keys between her fingers the way she'd been taught. The trees shifted in a wind she couldn't feel. Her phone said 7:43 and sunset had been at 7:51 and she picked up her pace.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "afraid",
+    "topic": "receiving a letter",
+    "text": "He didn't open it right away. He set it on the table and made tea and then came back and looked at it again. The postmark was from a city he hadn't expected. The handwriting on the front was careful, deliberate, which meant someone had taken time, which meant it mattered, which meant there was something he was about to know. He opened it slowly. His tea went cold. The last line was worse than the first.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "afraid",
+    "topic": "waiting at a train station",
+    "text": "She sat near the light and watched the far end of the platform and told herself there was nothing there. The station was not empty but the space felt thin. The train was seven minutes away. She had checked four times. She moved closer to the family, casually, not so close as to seem strange, and waited the remaining seven minutes with her back against the concrete pillar.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "desperate",
+    "topic": "a job interview",
+    "text": "He had told himself not to show it and he was telling himself again right now. He needed this. The word kept surfacing. He answered carefully, choosing words that didn't sound like pleading. When they paused between questions he filled the silence a beat too quickly. At the end he almost said too much caught himself, stopped a sentence short. Walking out, he counted his money in his head for the hundredth time this week.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "desperate",
+    "topic": "cooking dinner",
+    "text": "She was on the phone while she cooked and the phone kept cutting out and she kept saying yes, I understand, please just tell me what I need to do to fix this. The pot started to bubble over and she moved it without taking the phone from her ear. They put her on hold. The food burned at the edges. She didn't notice until the smell. She didn't care about the smell.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "desperate",
+    "topic": "walking in a park",
+    "text": "He had come to the park because he didn't know where else to go. He walked without any pleasure in it, texting one-handed, waiting for responses that weren't coming. He called and was sent to voicemail. He called again. He sat on a bench and wrote a message that he deleted and rewrote and finally sent, watching it stay unread. He got up and walked faster, as if the walking itself could close the distance.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "desperate",
+    "topic": "receiving a letter",
+    "text": "She read it through once and then sat on the floor and read it again. It was the answer she'd been waiting five months for and it was wrong. She turned it over, as if there might be something on the back. She reached for her phone and then put it down because there was no one she could call who would be able to change this. The letter sat on the floor in front of her and she pressed one hand down on it, flat, as if holding it still.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "desperate",
+    "topic": "waiting at a train station",
+    "text": "He needed the 11:42 and the board said delayed and the woman behind the counter said she didn't know how long. He explained his situation and she looked at him with professional sympathy that didn't change anything. He called ahead and explained. He asked about alternative routes, doing the math, none of it working out. He stood in the middle of the concourse with people flowing around him and finally called again to say he was trying, he was still trying.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "anxious",
+    "topic": "a job interview",
+    "text": "She had reviewed everything twice and still felt sure she'd forgotten something. In the elevator she checked her bag three times. They would probably notice she was nervous. She answered a question about strengths and immediately wondered if she should have said something different. The clock on the wall moved very slowly. She smiled too often and knew she was smiling too often and couldn't stop.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "anxious",
+    "topic": "cooking dinner",
+    "text": "He had said he'd cook and now he was cooking for five people and he wasn't sure the timing was going to work. The chicken needed another twenty minutes but the pasta was done now. He checked his phone to see if anyone was running late. They were not running late. He reread the recipe and found a line he might have misread earlier. He stirred everything faster than was probably helpful.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "anxious",
+    "topic": "walking in a park",
+    "text": "She had come to the park to not think about things and instead thought about things. She catalogued everything that was unresolved the email, the appointment on Thursday, the thing her friend had said. She kept checking her phone and putting it away. A dog came up to her and for three seconds nothing else existed, and then the dog went away and everything returned.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "anxious",
+    "topic": "receiving a letter",
+    "text": "It had been on the counter all day and she kept walking past it. She'd pick it up, feel the weight of it, set it back down. Eventually she sat down and opened it carefully. Her heart rate was unhelpful. She read slowly, holding her breath between sentences, and found on the third paragraph that it was in fact nothing, and sat there feeling both relieved and faintly ridiculous.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "anxious",
+    "topic": "waiting at a train station",
+    "text": "He checked the board and then checked his watch and then checked the board again. The train was on time but that could change. He stood near the front of the platform, calculating whether there would be seats, calculating whether he'd make the connection with two minutes to spare. He moved his bag from shoulder to shoulder. The announcement for an unrelated train made him look up very quickly.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "furious",
+    "topic": "a job interview",
+    "text": "They'd made him do a presentation, three hours of preparation for fifteen minutes in front of two junior managers who asked no questions about the content and then spent the remaining time asking about a gap on his resume from six years ago. He walked to the stairwell instead of taking the elevator. He descended all seven floors, each step deliberate, saying nothing to anyone.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "furious",
+    "topic": "cooking dinner",
+    "text": "She had specifically said no cilantro. She had said it when they ordered and when she'd reminded them and yet here it was. She ate two bites standing over the sink before she stopped. She took out bread and ate that instead, standing at the counter. She said nothing when he came into the kitchen, answered in single syllables, and when he asked if she was okay she said fine, in the voice that was not fine.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "furious",
+    "topic": "walking in a park",
+    "text": "He walked with his headphones in but no music playing because he didn't want music, he wanted to not speak to anyone. He'd been lied to, clearly and deliberately. He walked past a man throwing a frisbee to himself, which for some reason enraged him. He turned off the main path onto a less-used one, wanting fewer people. He walked for a long time. He did not feel better at the end.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "furious",
+    "topic": "receiving a letter",
+    "text": "He read it quickly, once, and set it down. Then he read the paragraph in the middle again, the one that contained at this time and we feel it is best. He put it in a drawer. He went to the other room and stood there. He came back, opened the drawer, and read that paragraph a third time, more slowly, so that he could be certain his anger was exactly accurate, which it was.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "furious",
+    "topic": "waiting at a train station",
+    "text": "There was an announcement that was not an explanation and then another that contradicted the first. The customer service window had a line that was not moving. He stood in it for forty minutes to speak with someone who knew nothing additional and could offer only a refund process that would take six to eight weeks. He thanked her in a voice that was completely level and completely cold.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "panicked",
+    "topic": "a job interview",
+    "text": "She had the right building and the wrong floor and discovered this at 9:58 for a 10:00 interview. The elevator moved with exceptional slowness. She answered the first question from muscle memory because her brain was still on the stairwell she'd taken when the elevator failed her a second time. She hoped her voice sounded normal. It might have. She couldn't quite tell.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "panicked",
+    "topic": "cooking dinner",
+    "text": "The smoke alarm was going and the window was stuck and she couldn't turn off the burner because the knob had jammed and someone was knocking at the door. She turned a dish towel in the direction of the alarm. She got the window open on the third try. The knob turned when she tried it this time. The alarm stopped. The cat reappeared from under the bed, offended. She leaned against the fridge and breathed.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "panicked",
+    "topic": "walking in a park",
+    "text": "He had been sitting on a bench when he realized his wallet wasn't in his jacket and then not in his bag. He stood up too fast and looked back the way he'd come. He checked his jacket again, all the pockets, inner and outer, his hands slightly unreliable. On the third check his fingers found the wallet in the inner pocket he'd checked twice before, and he sat back down and pressed it against his chest.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "panicked",
+    "topic": "receiving a letter",
+    "text": "She hadn't been expecting it and the return address made the whole morning shift. She opened it in the hallway, standing. Her eyes went to the bottom first. She read it from the top three times before she was sure she understood it correctly. She texted her sister a message that was mostly question marks and then stood there waiting for the dots that meant her sister was typing back.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "panicked",
+    "topic": "waiting at a train station",
+    "text": "The train was there and the doors were closing and she was still thirty meters away. She ran. Her bag hit her hip with every stride. The doors closed. She arrived at the door and hit the button and it did not open. The train pulled away. She stood on the platform, still breathing hard, and looked at the schedule board, and looked at her phone, and started calculating the fastest way to explain this to the person waiting on the other end.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "sad",
+    "topic": "a job interview",
+    "text": "She smoothed her skirt for the fourth time before entering the glass lobby. In the interview room, the questions came and she answered them carefully, her voice steady. When the interviewer asked where she saw herself in five years, she paused a beat too long. The honest answer was somewhere else, somewhere things had gone differently. She gave the practiced answer instead.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "sad",
+    "topic": "cooking dinner",
+    "text": "She made enough pasta for two without meaning to, only realizing it when she drained the pot. She didn't reduce it. She sat at the table beside the chair nobody was sitting in. The sauce was from a jar, the kind he used to complain was too sweet. She ate slowly, listening to the refrigerator hum.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "sad",
+    "topic": "walking in a park",
+    "text": "He walked along the path by the pond and watched two children feed bread crusts to the ducks. He slowed without stopping. He sat on the far bench and looked at the sky, which was ordinary and blue and gave him nothing. A sparrow landed near his shoe and looked at him briefly before flying away. He stayed another few minutes, then walked home the long way.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "sad",
+    "topic": "receiving a letter",
+    "text": "The envelope had been forwarded twice. She recognized the handwriting before she even turned it over. The letter was short, newsy in a careful way that said nothing direct. There was a photograph tucked inside, a family gathering she hadn't been at. She looked at it for a long time, then set it on the counter and went to make tea.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "sad",
+    "topic": "waiting at a train station",
+    "text": "The departure board clicked and she watched it without really reading it. A couple nearby argued quietly about which platform, and then resolved it and walked away together. The bench she sat on was cold. She checked her phone, not because she expected anything, but because it was something to do with her hands. The train came on time, and she got on it, and the city slid away behind the glass.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "bored",
+    "topic": "a job interview",
+    "text": "He'd answered these questions before at four other companies in the past two months and he could feel himself giving the same answers in the same order. The interviewer was pleasant, taking notes on a yellow legal pad. The office plants behind her looked fake but might have been real. When she described the company culture as dynamic and fast-paced he nodded and said that sounded exciting.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "bored",
+    "topic": "cooking dinner",
+    "text": "He stood at the stove and stirred the soup because it needed to be stirred, watching the slow rotation of lentils in the pot. He had eaten this soup many times. It was fine. The kitchen radio was playing something he didn't dislike. He added a pinch of cumin and replaced the lid. He checked his phone, put it back in his pocket, and stirred once more.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "bored",
+    "topic": "walking in a park",
+    "text": "She'd done this loop so many times she knew exactly where the path dipped, where the tree roots had buckled the asphalt. The park was pleasant in an unremarkable way. She stopped at the fountain and looked at the coins people had thrown in, then kept walking. She checked her watch. She had another fifteen minutes before she was due back.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "bored",
+    "topic": "receiving a letter",
+    "text": "It was from his bank, as it turned out, or possibly his dentist. He opened it with the edge of his thumb and read it in roughly the time it took to finish one sip of coffee. There was a reference number at the top and a printed signature at the bottom. He folded it in thirds and put it on the stack of other things he technically needed to deal with.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "bored",
+    "topic": "waiting at a train station",
+    "text": "Eighteen minutes. He had checked twice. He leaned against a pillar and scrolled through his phone without opening anything. A pigeon walked along the floor with an air of focused purposefulness that he almost envied. He watched it until it disappeared behind a luggage cart, then looked at his phone again. Sixteen minutes now.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "depressed",
+    "topic": "a job interview",
+    "text": "He had prepared. He had practiced in the bathroom mirror. In the actual room, the words came out approximately right, though it felt like watching himself from a slight remove, from somewhere near the ceiling. He said he was passionate about the industry, which was a lie and also the truth, depending on what year you asked him. Afterward, he couldn't remember if he'd thanked her.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "depressed",
+    "topic": "cooking dinner",
+    "text": "It had been cereal for four nights and she'd told herself tonight would be different. She had bought an onion and some chicken. She got out a pan. She found a knife. The onion was harder to peel than it should have been. She cooked the chicken until it was done and put it on a plate and ate standing at the counter because sitting down felt like a decision she hadn't made yet.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "depressed",
+    "topic": "walking in a park",
+    "text": "She went because the internet said sunlight was supposed to help. The park was bright and the trees were beginning to green and it was all genuinely very nice, she supposed. She walked along the main path and did not feel the particular lift that was supposed to happen. A dog ran after a ball with delirious enthusiasm. She watched it and tried to locate something in herself that corresponded. After thirty minutes she went home and lay on the couch.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "depressed",
+    "topic": "receiving a letter",
+    "text": "It sat on the mat for most of the morning. He had stepped over it twice before he finally picked it up. He recognized his mother's handwriting. Inside were two pages full of news about people and places that had once meant a great deal and now arrived at a distance. She wrote that she hoped he was taking care of himself. He placed the letter on the windowsill. He meant to write back. He went back to bed.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "depressed",
+    "topic": "waiting at a train station",
+    "text": "He had arrived early, as he always did. He sat on the bench nearest the window and watched the gray light move across the platform. Other travelers passed with their rolling bags and purposeful strides. His train was on time. Everything was proceeding normally. He didn't understand why that felt like no comfort at all. Eventually the train arrived.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "gloomy",
+    "topic": "a job interview",
+    "text": "Rain had been falling since morning and the office towers were half-dissolved in low cloud. The ceiling lights were the kind that buzzed just below the threshold of hearing. The interview went well enough, meaning it didn't go badly. The interviewer had a view of the gray river behind him and she kept nearly looking past his shoulder at it. By the end she had learned very little.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "gloomy",
+    "topic": "cooking dinner",
+    "text": "Outside, the sky had gone the color of a pewter plate and the kitchen light felt dim. She diced the carrots mechanically. Rain began sometime after she added the bay leaf, ticking against the window. The kitchen smelled good, at least. Something about the warmth of the stove and the smell of onion and thyme made the evening bearable, almost comfortable.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "gloomy",
+    "topic": "walking in a park",
+    "text": "The afternoon had the particular quality of late autumn light, flat and directionless, draining color from everything. The trees had mostly shed and their wet trunks stood in rows like dark sentinels. He walked with his collar up. The paths were mostly empty. A few dead leaves skated across the path on a low wind. He walked the full circuit once and emerged where the streetlights were already on.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "gloomy",
+    "topic": "receiving a letter",
+    "text": "It arrived on a Tuesday in an overcast week. She opened it at the kitchen table while the radiator ticked and the grey afternoon pressed itself against the glass. It was from a solicitor, impersonal, procedural. The lamp cast a small yellow circle on the table. Beyond its reach the room was full of shadows that had been there all winter, and she sat in the edge of the light reading the letter a third time.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "gloomy",
+    "topic": "waiting at a train station",
+    "text": "The station was the kind with a vaulted ceiling that made every sound echo and blur into a low, cold murmur. The light through the high windows had the milky quality of overcast November. He sat on a bench with his bag beside him. His train had been delayed by fifteen minutes and then by another ten. He pulled his coat around him more tightly. The platform beyond the gate was visible, empty and wet.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "melancholy",
+    "topic": "a job interview",
+    "text": "The building was the same one where she'd worked her first job, though the company was different now. She mentioned this to no one. The interview was for a position a step back from where she'd been before things unraveled. The woman across the table was perhaps ten years younger and asked questions with a genuine energy she remembered once having. On the way out she paused in the lobby, trying to remember where the old reception desk had stood.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "melancholy",
+    "topic": "cooking dinner",
+    "text": "He found his grandmother's recipe card in the back of the drawer her handwriting in faded blue ink, the card spotted with what might have been vanilla or might have been time. He wasn't making what was on the card. But he left it out while he cooked, and every few minutes he glanced at the looping letters. He ate alone at the table with the recipe card beside him, not reading it, just near it.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "melancholy",
+    "topic": "walking in a park",
+    "text": "It was the same park where she'd spent summers as a child, though the old bandstand was gone now. She walked past the pond, which was still there, still the same muddish green. She sat on a bench and watched a father push a stroller. She thought of nothing specific, only felt the weight of years in her chest, not unpleasant exactly, more like the weight of a quilt on a cool morning.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "melancholy",
+    "topic": "receiving a letter",
+    "text": "It was a birthday card from her oldest friend, the kind of friend she now spoke to twice a year. Inside was a small watercolor of a place they had both loved when they were twenty-two. The card said simply: still think of this. She stood by the window and felt the strangeness of time. She wrote a reply that evening, the longest thing she'd written by hand in years.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "melancholy",
+    "topic": "waiting at a train station",
+    "text": "He had waited at this station before, years ago, seeing someone off. Now he sat on the opposite platform and tried to remember how that morning had felt. The details resisted him. The platforms were different now. A train arrived and released its passengers. He watched them go, thinking of nothing and everything, until his own train came.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "tired",
+    "topic": "a job interview",
+    "text": "She had slept badly, woken too early, and found herself in a waiting room with her portfolio on her lap and a coffee cup already mostly gone. The questions were standard and she answered them competently, though at one point she lost the thread of a sentence and had to back up. On the train home she was asleep before the second stop, her head tipped against the window.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "tired",
+    "topic": "cooking dinner",
+    "text": "She stood at the counter and looked at the refrigerator for a long time without the information resolving into a plan. Her feet hurt. She settled on eggs because it was fast and required a minimum of decisions. She ate on the couch with her feet tucked under her. She fell asleep before she'd finished and woke an hour later with the fork still in her hand.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "tired",
+    "topic": "walking in a park",
+    "text": "He had told himself the walk would help and he was still waiting for this to be true. Each step was fine on its own but the accumulated effort of a week had left a heaviness behind his eyes and in his legs. He stopped on a bridge over a creek and leaned on the railing. The water moved over the rocks and he watched it for longer than he intended, partly because stopping felt very good.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "tired",
+    "topic": "receiving a letter",
+    "text": "She found it in the afternoon's mail and brought it inside with the intention of reading it properly. Instead she read it standing in the hallway, leaning against the wall, because that was as far as she'd gotten. It was from her brother and deserved a proper response. She sat on the bed for a moment to think and was asleep within minutes with the letter still on the nightstand.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "tired",
+    "topic": "waiting at a train station",
+    "text": "He found a seat and immediately let his head fall back against the wall, his eyes closing. He snapped back to alertness twice once when someone sat beside him and checked the board with the frantic efficiency of a person who couldn't trust himself to stay conscious. His train appeared. He stood, shouldered his bag, and walked to the platform with the determination of someone conserving every remaining unit of energy.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "nostalgic",
+    "topic": "a job interview",
+    "text": "The building smelled of carpet cleaner and printer toner and something that took her instantly back to her very first day of work a different building, a different decade. The receptionist offered water in a glass with a folded napkin beneath, which struck her as both old-fashioned and kind. She found herself, partway through the interview, smiling at the wrong moment, at a memory that had nothing to do with the question.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "nostalgic",
+    "topic": "cooking dinner",
+    "text": "She was making ratatouille because she had squash that needed using, but the smell of the tomatoes and herbs was her mother's kitchen on a Sunday in August, completely and without warning. She stood over the pot and breathed it in. She turned the radio dial until she found something older, something her mother might have chosen, and cooked the rest of the meal slow and not quite in the present.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "nostalgic",
+    "topic": "walking in a park",
+    "text": "He recognized the bench before he recognized anything else the particular iron curve of its back, one armrest missing since as long as he could remember. He sat on it as he had when he was sixteen. The fountain had been restored; he remembered when it didn't work. He watched a boy hang upside down from the bars and thought of the feeling of blood rushing to his head on a summer afternoon, long ago.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "nostalgic",
+    "topic": "receiving a letter",
+    "text": "The handwriting alone that precise, slightly formal cursive was enough to stop her in the doorway. Miss Harlow had kept the letter. Said she had kept them all. She sat down at the table and read it twice and was briefly, quietly, eleven years old again.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "nostalgic",
+    "topic": "waiting at a train station",
+    "text": "This was where his grandfather had brought him once, on a special trip, just the two of them, to watch the express trains. He had been six or seven and the trains had seemed enormous. Now he stood on the same platform. He stood close to the yellow line as each train came in and let the pushed air move through his hair, and for a moment the scale shifted and he was very small and everything was very large.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "guilty",
+    "topic": "a job interview",
+    "text": "He answered every question truthfully except one the gap in employment, which he explained as freelance consulting. He watched himself give the explanation smoothly and felt, instead of relief, a low uncomfortable heat in his chest. On the walk to the elevator he wondered whether it mattered, whether the explanation was actually not so much a lie as a simplification. He kept walking.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "guilty",
+    "topic": "cooking dinner",
+    "text": "She was making his favorite meal on the night she had decided she would tell him. She measured out the spices carefully. She had rehearsed what she would say but standing over the stove she rehearsed it again. Nothing sounded right. The kitchen filled with good smells. He would come home and see the table and be pleased, and that made everything harder and also more necessary.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "guilty",
+    "topic": "walking in a park",
+    "text": "He took the long way through the park because he was not ready to be home yet. He had said something at lunch that he could not stop replaying not a lie, but not the full truth either. He stopped and watched two pigeons quarrel over a crust and felt vaguely implicated. He had his phone in his pocket. He could call and simply say the thing he hadn't said. He kept walking.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "guilty",
+    "topic": "receiving a letter",
+    "text": "It was from Elena, and she had clearly taken time with it. There was nothing in it that accused him of anything, which made it worse. She wrote that she wasn't angry. He had let three months pass without answering. He had no sufficient reason for this. He got out paper and sat down to write back, not with an excuse, just with the truth, because she deserved at least that.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "guilty",
+    "topic": "waiting at a train station",
+    "text": "He was early because he couldn't sit in the apartment anymore. He had agreed to something he shouldn't have. The station was busy and unhelpful in its busyness all those people going somewhere without his particular weight on their chests. He checked his messages and there was one from his sister that he read and didn't answer. The board showed his train on time. He stayed seated another few minutes before making himself stand.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "neutral",
+    "topic": "a job interview",
+    "text": "She arrived at the building five minutes early, signed in at reception, and was given a visitor badge. The interview lasted forty minutes and covered her previous experience, her technical skills, and her availability. She asked two questions about the role and received answers. On the way out she was told the team would be in touch within the week.",
+    "type": "neutral"
+  },
+  {
+    "emotion": "neutral",
+    "topic": "cooking dinner",
+    "text": "He took the chicken out of the refrigerator thirty minutes before cooking. He diced one onion and two cloves of garlic and softened them in a pan with oil. He added the chicken, browned it, then added tomatoes, salt, and a lid. He set a timer for twenty-five minutes. When it went off he checked the chicken, adjusted the salt, and served it with rice. He ate at the table, then washed the dishes.",
+    "type": "neutral"
+  },
+  {
+    "emotion": "neutral",
+    "topic": "walking in a park",
+    "text": "She entered the park at the south gate and followed the main path counterclockwise. The park was moderately busy. She completed one full circuit in approximately twenty minutes, then exited through the north gate. She stopped at the water fountain. The weather was mild and dry. She continued home, taking the side street because it was marginally shorter.",
+    "type": "neutral"
+  },
+  {
+    "emotion": "neutral",
+    "topic": "receiving a letter",
+    "text": "The letter was between a utility bill and a supermarket leaflet. It was from his landlord, confirming the lease renewal terms. He read through it, compared two figures against the previous agreement, found them consistent, and signed where indicated. He put the signed copy in an envelope. He filed the second copy in the folder he kept for household documents.",
+    "type": "neutral"
+  },
+  {
+    "emotion": "neutral",
+    "topic": "waiting at a train station",
+    "text": "The train was scheduled to depart at 14:22. He arrived at 14:05 and checked the departure board. He found platform seven, validated his ticket, and waited. The train arrived at 14:21. He boarded the second carriage, found a window seat, and placed his bag in the overhead rack. The train departed at 14:22 as scheduled.",
+    "type": "neutral"
+  },
+  {
+    "emotion": "excited",
+    "topic": "fixing a broken machine",
+    "text": "She tore open the side panel before the toolbox was even fully unlatched, fingers already reaching for the tangle of wires inside. Her heart was hammering. She'd been waiting three weeks to get her hands on this thing, and now, finally, here it was—busted and beautiful and entirely hers to figure out. Each component she pulled free felt like unwrapping a gift. She muttered possibilities to herself, swapping theories faster than she could test them, her whole body leaning into the work.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "excited",
+    "topic": "watching the sunset",
+    "text": "He grabbed his roommate by the sleeve and dragged him to the window without explanation. Look—just look at that. The sky had gone completely mad with color, orange bleeding into violet bleeding into something that didn't have a name yet. He pressed his nose against the glass like a kid at an aquarium. He pulled out his phone, put it away, pulled it out again. No picture was going to catch it.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "excited",
+    "topic": "moving to a new city",
+    "text": "The moving truck wasn't even fully unloaded when she started walking. She didn't have a destination—that was the whole point. Every block was a question mark, every storefront a possibility. She photographed a fire hydrant because it was painted teal and she'd never seen a teal one before. She took a wrong turn and ended up at a canal she hadn't known existed and stood there laughing at nothing.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "excited",
+    "topic": "visiting a hospital",
+    "text": "He strode down the corridor checking the room numbers with the focused energy of someone who'd been sitting in a car for four hours and could not slow down now. In his arms, wrapped in tissue paper, were flowers he'd bought at three different gas stations because one bouquet hadn't seemed like enough. The nurses gave him looks. He gave them back a grin that was slightly too wide for a hospital hallway.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "excited",
+    "topic": "talking to a stranger",
+    "text": "The woman at the bus stop mentioned, offhandedly, that she'd once spent a winter in Iceland, and that was all it took. He turned fully toward her like a sunflower finding light. He'd been planning a trip there for years and now here was someone who'd actually done it. He had approximately forty questions and was already calculating how long until the bus arrived.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "enthusiastic",
+    "topic": "fixing a broken machine",
+    "text": "He'd already watched seven tutorial videos and taken notes before he even touched the machine. Now he moved through the repair with the methodical energy of someone who genuinely loved this kind of problem. He narrated each step quietly to himself. When a bolt stripped, he reached for the workaround he'd read about and tried that. He was in no hurry. This was exactly the kind of afternoon he would have chosen.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "enthusiastic",
+    "topic": "watching the sunset",
+    "text": "She'd set an alarm for it. Packed a thermos of tea, spread a blanket on the hillside. She knew the science of why the colors happened and found that knowing made it better. As the sun touched the ridge, she pointed things out to no one in particular, naming crepuscular rays, the Belt of Venus rising in the east. She drank her tea and stayed until the last color left.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "enthusiastic",
+    "topic": "moving to a new city",
+    "text": "He'd made a spreadsheet of neighborhoods before he'd even signed the lease. Not an anxious spreadsheet—a delighted one, color-coded, full of restaurants and parks and museums. Moving day felt like the spreadsheet becoming real. He carried boxes with a bounce in his step. By evening he'd already walked to the nearest coffee shop and introduced himself to the barista.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "enthusiastic",
+    "topic": "visiting a hospital",
+    "text": "She came prepared: snacks in a tote bag, three different podcasts downloaded, a small puzzle she thought they might do together. She'd memorized the parking structure layout from the hospital website. In the elevator she reviewed her mental list. Not out of anxiety—she simply liked showing up for people well. When she found the room, she knocked cheerfully and held up the tote bag.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "enthusiastic",
+    "topic": "talking to a stranger",
+    "text": "The man in line at the bookstore was holding a copy of the same novel she'd just finished, and she couldn't let that pass. She leaned over and said the ending had wrecked her and she needed to know what he thought about the scene on the bridge. He looked startled, then interested. By the time they reached the register, they'd exchanged three recommendations and he'd written his email on a receipt.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "thrilled",
+    "topic": "fixing a broken machine",
+    "text": "The moment the motor turned over, she let out a sound that wasn't quite a word—somewhere between a gasp and a laugh. She'd been at it for six hours. She'd stripped two screws and burned her wrist. And now it was running. She stood there listening to it hum, hands still trembling slightly, grease on her cheek, the most absurd grin spreading across her face.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "thrilled",
+    "topic": "watching the sunset",
+    "text": "It was the kind of sunset that made you feel chosen. He'd been hiking for six hours and was sitting on a granite ledge when the clouds caught fire. His breath left him. He sat absolutely still, afraid that any movement might break the spell. The light shifted every thirty seconds, each new configuration more impossible than the last. He didn't take a single photo. He just sat there with the feeling pressing against the inside of his ribs.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "thrilled",
+    "topic": "moving to a new city",
+    "text": "She stood in the empty apartment and turned in a slow circle and thought: this is mine. Hers. A city she'd chosen, an address no one from her old life could picture. The floor was cold through her socks and the overhead light was ugly and there wasn't a single piece of furniture yet, and she didn't care. She spread her arms out wide just to feel all the space around her.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "thrilled",
+    "topic": "visiting a hospital",
+    "text": "He pushed open the door and there she was—his mother, sitting up in bed, color in her cheeks, the oxygen tube gone. Three days ago the doctor's face had been carefully neutral. And now she looked up and made the face she always made when she saw him, and he crossed the room in three steps and grabbed her hand and held on.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "thrilled",
+    "topic": "talking to a stranger",
+    "text": "She'd been on the same research problem for two years when the man at the conference reception mentioned a paper she'd never heard of that described almost exactly the mechanism she'd been trying to prove. She set down her wine glass very carefully. She asked him to say the author's name again. Her hands were steady but her mind was going very fast and bright.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "joyful",
+    "topic": "fixing a broken machine",
+    "text": "He fixed it on the first try, which almost never happened, and then he carried the old radio into the kitchen and set it on the counter and found a station playing something he recognized and turned it up. His daughter wandered in, drawn by the music, and he spun her around once without explaining why, and she laughed, not knowing the reason and not needing one.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "joyful",
+    "topic": "watching the sunset",
+    "text": "She sat on the porch with her feet up on the railing and her neighbor's dog asleep across her lap and a cold drink sweating onto the armrest. The sky was doing something spectacular but she wasn't watching it the way she watched things that demanded attention. She was just there, in it, present in the loose unhurried way of a person who has nowhere else to be.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "joyful",
+    "topic": "moving to a new city",
+    "text": "She found the bakery by accident, three blocks from her apartment, on her third morning. It was tiny and warm and smelled like cardamom. The woman behind the counter asked if she'd like to try the new thing they were testing. She said yes. She sat at the single small table by the window and ate the pastry slowly and thought she was going to be happy here.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "joyful",
+    "topic": "visiting a hospital",
+    "text": "The baby had arrived at 3 a.m. and when they placed her in his arms he went very quiet. She was so small. She was looking at him with the unfocused seriousness of someone encountering the world for the first time, and he looked back entirely undone. He said her name once, softly, just to hear it in the room.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "joyful",
+    "topic": "talking to a stranger",
+    "text": "The old man on the bench had three pigeons eating from his palm and one perched on his knee. She sat down at the other end. He told her each pigeon had a name. She said she'd always been too impatient to be trusted with animals. He said patience wasn't really it—you just had to be still. They sat together in the thin winter sun and he let her try with the seed and one of the pigeons came.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "proud",
+    "topic": "fixing a broken machine",
+    "text": "He stepped back and crossed his arms and looked at what he'd done. The press had been sitting broken in his shop for two years—two years people said just buy a new one—and he had refused. He'd sourced the parts himself, machined one from scratch. And now it ran. He just stood there in the quiet shop with the sound of it working.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "proud",
+    "topic": "watching the sunset",
+    "text": "They'd built the shelter themselves over two weekends. Tonight it was full. The families who used it most were gathered watching the sunset from the hillside, and her daughter had organized the whole thing. She stood slightly apart and watched her daughter move through the crowd, easy and capable, and felt something she had no good word for.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "proud",
+    "topic": "moving to a new city",
+    "text": "She called her mother from the new apartment and tried to explain what it felt like to have actually left, packed everything, and landed somewhere entirely new on her own. Her mother asked if she was scared. A little, she said. What she actually felt was a settled satisfaction, like a door she'd been pushing against had finally opened.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "proud",
+    "topic": "visiting a hospital",
+    "text": "She'd handled the whole thing herself—the calls, the insurance forms, the consultation in a language that was not her first. Her father had not needed to worry about any of it. When she arrived the morning of the procedure, he said he didn't know what he would have done without her. On the drive home, alone in the car, she let herself feel it.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "proud",
+    "topic": "talking to a stranger",
+    "text": "After the talk, a woman he'd never met said that five years ago she'd read his first paper and it had changed the direction of her thesis. Walking back to his hotel, he thought about twenty-six-year-old him, the one who hadn't known if any of it was going anywhere. The work had mattered. Someone had picked it up and carried it forward.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "happy",
+    "topic": "fixing a broken machine",
+    "text": "The sewing machine had belonged to her grandmother and her mother and now it belonged to her, and now it worked. She tested it on a scrap of cotton—just a straight line—and the stitch was even and clean. She folded the scrap and put it in the tin where she kept the bobbins. She'd call her mother later. For now she made herself a cup of tea.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "happy",
+    "topic": "watching the sunset",
+    "text": "They hadn't planned it. They were just driving back from the grocery store and he said pull over. They both got out and leaned against the warm hood. No one said much. The bag with the cold things was in the back seat and they were running late and neither of them mentioned it. Afterward they just got back in the car and kept going.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "happy",
+    "topic": "moving to a new city",
+    "text": "Two months in, she realized she'd started having preferences—a favorite corner of the park, a coffee order the barista made without being asked. The city was becoming hers in small, ordinary ways. Nothing dramatic had happened. She was just a person living somewhere she'd chosen, building the small habits of a life.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "happy",
+    "topic": "visiting a hospital",
+    "text": "She brought the book they'd been reading together and picked up exactly where they'd left off. He closed his eyes and she read aloud and the machines were there and the IV was there, and also: the story was there. The particular voice she always used for the villain. When she stopped to check on him he said keep going.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "happy",
+    "topic": "talking to a stranger",
+    "text": "The woman on the train had a folded paper crane sitting on her open book. She'd folded it that morning—she folded one every day. They talked for two stops about the things you decide to keep versus the things you leave behind. She got off at her station with the crane still in her hand and gave him a small wave from the platform.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "calm",
+    "topic": "fixing a broken machine",
+    "text": "He worked slowly, with no particular agenda. He spread a cloth on the workbench, laid the components out in sequence. When he encountered a piece he didn't recognize, he took a photograph and looked it up. He wasn't frustrated by the setbacks. He kept a glass of water nearby and worked through the morning without hurry.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "calm",
+    "topic": "watching the sunset",
+    "text": "She sat with her back against the old willow and watched the light diminish. There was nothing she needed to do. She noticed the way the far bank darkened first, then the water, then the sky. Somewhere downstream a heron called once and was silent. Her breathing slowed to match the pace of things.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "calm",
+    "topic": "moving to a new city",
+    "text": "She unpacked one box at a time and put each thing in a considered place. No rush. She made the bed first, then found where the light was best and put the reading chair there. The newness of the place was interesting rather than alarming. She had done harder things. She went to bed early and slept straight through.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "calm",
+    "topic": "visiting a hospital",
+    "text": "He sat beside the bed and held his father's hand and didn't say much. His father wasn't quite present—somewhere in the middle distance the medications made. The monitors kept their steady count. He wasn't bracing against anything. He was just present in the difficult room, doing the only thing that could be done, which was to stay.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "calm",
+    "topic": "talking to a stranger",
+    "text": "She'd ended up at the same small table as the older woman with the crossword, and they'd established a comfortable silence before either spoke. When the woman asked about a six-letter word for transformation, she thought about it properly before answering. The afternoon went on around them, unhurried, full of the ease of strangers who have no claims on each other.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "relaxed",
+    "topic": "fixing a broken machine",
+    "text": "He'd cleared his whole afternoon for it. No deadline, nowhere to be. He put on an album and poured himself a glass of something cold and got under the sink. It was awkward and cramped and he didn't care. He worked by feel as much as sight. The drip had been there for months. It would be done by dinner.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "relaxed",
+    "topic": "watching the sunset",
+    "text": "She was already in her pajamas. The wine was poured. She'd dragged the armchair to face the window and had a blanket across her lap. The sunset came and went and she watched it with unhurried attention. The neighbor's kid was playing in the yard below. She refilled her glass and stayed in the chair long after the light was gone.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "relaxed",
+    "topic": "moving to a new city",
+    "text": "He hadn't made any plans for his first Sunday. He slept until he wasn't tired, made coffee at the pace coffee deserved, and took it to the small balcony. A cat was watching him from the building opposite. He watched it back. He wasn't trying to fall in love with the place. He was just letting it be what it was.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "relaxed",
+    "topic": "visiting a hospital",
+    "text": "She brought a book for herself, knowing the appointment would run long. She found a chair by a window with decent light and settled in. She read two chapters. When a child started making towers out of magazines she watched for a while, mildly entertained. She had her book and her water bottle and her patience.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "relaxed",
+    "topic": "talking to a stranger",
+    "text": "The ferry ride was forty minutes and the man next to him knew a great deal about the island. He asked a couple of questions out of politeness and found himself actually interested. The man had no agenda—just someone who'd been coming out here for thirty years. They stood with the wind and the water and by the time they docked he felt like he'd been somewhere already.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "serene",
+    "topic": "fixing a broken machine",
+    "text": "She worked in the early morning, before anyone else was up. The garage was cool and still. She moved methodically, the sound of her tools small and specific in the quiet. Outside the window the sky was lightening. She was exactly here, with the problem in front of her and the solution taking shape under her hands.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "serene",
+    "topic": "watching the sunset",
+    "text": "He had come to the beach often enough that the ritual had become part of him. He removed his shoes at the same place, walked to the water's edge. He stood in the shallow wash and watched the light until it was gone. The space in his mind was open and the sky was open and for a little while they were continuous.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "serene",
+    "topic": "moving to a new city",
+    "text": "Three weeks in, she found her rhythm. She woke to the particular sounds of the street and they no longer woke her so much as accompanied her out of sleep. She made coffee and stood at the window and was entirely present in the morning. There was just the room, and the coffee, and the light coming in at a new angle.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "serene",
+    "topic": "visiting a hospital",
+    "text": "She sat with her aunt in the garden courtyard for the better part of an hour, saying very little. The garden was small and tended. Her aunt tracked a sparrow across the bricks with the patient attention of the convalescent. She held her hand. They watched the light move through the leaves. Neither of them was waiting for the silence to end.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "serene",
+    "topic": "talking to a stranger",
+    "text": "The old potter was not trying to teach her. He was simply working, and she was watching. The wheel turned. His hands moved without hesitation. He said occasionally something quiet about clay or water. She sat on a stool in the corner and felt the afternoon slow down to the pace of something being made carefully.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "content",
+    "topic": "fixing a broken machine",
+    "text": "It took her all morning and she learned three things she hadn't known before and at the end the machine ran. She cleaned her tools and put them away. Nothing about the day had been remarkable, and yet she felt this was exactly what a Saturday was for. She turned off the light and went in for lunch.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "content",
+    "topic": "watching the sunset",
+    "text": "He watched it from the garden while still technically weeding. He'd stopped actually pulling anything and was just crouching there with dirt in his hands. The tomatoes were coming in. The back fence needed painting. There was always something. But right now he just stayed in the cooling air while the sky did what it was doing.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "content",
+    "topic": "moving to a new city",
+    "text": "Six months in, she stopped noticing that she'd moved. The routes were just her routes now. The coffee shop was just her coffee shop. She had a favorite lamp, and a dry cleaner she trusted. One evening she realized she hadn't thought about her old city in two weeks. It wasn't loss. It was simply the present, doing its job.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "content",
+    "topic": "visiting a hospital",
+    "text": "She arrived with nothing more elaborate than herself. She sat with her brother for three hours and they talked about things that had nothing to do with the surgery. He laughed twice, properly, not the hospital kind. The nurse smiled at the two of them. Outside the window, the city was doing what it always did.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "content",
+    "topic": "talking to a stranger",
+    "text": "They'd shared a bench in the park for most of the afternoon, reading their separate books, occasionally watching the same dog. He wasn't sure when the conversation had started—it had accumulated rather than begun. She stood up eventually and they went their separate ways and he walked home feeling the day had been well used.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "peaceful",
+    "topic": "fixing a broken machine",
+    "text": "The last part seated properly just after dark. She reassembled it slowly, checking her work before moving on. When she was done she sat in the quiet workshop for a while. This room had always been the place where things came back to working order. She pressed the switch. The machine turned over smoothly. She turned off the light.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "peaceful",
+    "topic": "watching the sunset",
+    "text": "She brought nothing to it except herself. No wine, no phone, no company—just the hill and the bench she'd found during the strange year. She sat with her hands in her lap and let the day settle out of her. She was just here, behind her own eyes, while the sky changed quietly above the ordinary, irreplaceable world.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "peaceful",
+    "topic": "moving to a new city",
+    "text": "The apartment had a quietness she hadn't expected—something in the old walls. She noticed it most in the early evening. She would stop and just stand for a moment, listening to the nothing. It was a good nothing, full rather than empty. The place itself seemed patient with her, giving her room to arrive slowly.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "peaceful",
+    "topic": "visiting a hospital",
+    "text": "The afternoon ward was quiet. She sat in the chair beside her grandmother's bed and read while her grandmother dozed. The light through the window was the soft gray of a cloudy afternoon. Somewhere down the corridor a radio played something old. She was simply present in the room where her grandmother was, which was the right place to be.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "peaceful",
+    "topic": "talking to a stranger",
+    "text": "They talked for a long time with no agenda. He was waiting for his sister; she was waiting for her train. The conversation moved without effort—through places they'd both been, through a long silence neither broke too quickly. When her train came they shook hands and she went and he sat back down, feeling the day had been quietly completed.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "angry",
+    "topic": "fixing a broken machine",
+    "text": "He'd been sold a faulty part. He was certain of it now. He'd replaced everything and it still wasn't working. The support line had a ninety-minute hold time. He set down the wrench more carefully than he felt like doing. He walked to the other end of the garage and breathed. He picked up the wrench and went back.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "angry",
+    "topic": "watching the sunset",
+    "text": "The development was right there on the hill where you used to see the whole valley. Three stories of gray condominiums blocking the horizon from the park where she'd walked every evening for nine years. She stood at the end of the path and felt it as a physical thing. The sky above was still doing something beautiful. She watched it anyway. She refused to let them have that too.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "angry",
+    "topic": "moving to a new city",
+    "text": "The property manager hadn't mentioned the construction noise. He'd specifically asked about noise. He'd asked twice. The drill started at seven every morning. He'd filed a complaint and received a template response. He read it twice, coffee getting cold, and then set the phone face-down on the counter. He went to work through the noise, jaw set.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "angry",
+    "topic": "visiting a hospital",
+    "text": "They'd made her wait four hours for a room that should have been ready at two. Four hours while her mother sat in a wheelchair, tired and in pain. The third time she'd gone to the desk she'd asked to speak with the charge nurse. She was not someone who made scenes. But she kept records. She wrote down names and times on her phone.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "angry",
+    "topic": "talking to a stranger",
+    "text": "The man had been talking for twenty minutes at the community meeting and had said nothing new, only louder. When he referred to the families being displaced as a concern she raised her hand. She was given two minutes. She used one and a half. She didn't raise her voice. She was precise, naming specific numbers and dates and names.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "afraid",
+    "topic": "fixing a broken machine",
+    "text": "She'd opened the panel and immediately wished she hadn't. The wiring inside was scorched and improvised, evidence of a previous repair done badly. She sat back on her heels and looked at it. This was not a machine problem anymore—this was something that could start a fire. She photographed it carefully, then closed the panel and called someone who would know.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "afraid",
+    "topic": "watching the sunset",
+    "text": "She watched it from the window of the waiting room because there was nowhere else to be. Her husband was still in surgery. The doctor had said going well but that was three hours ago. The sky outside was doing something beautiful and indifferent. She pressed her hand flat against the cold glass. There was only the window and the sky and the waiting.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "afraid",
+    "topic": "moving to a new city",
+    "text": "The apartment felt different at night. In the daytime it was a project, full of boxes. At night it was unfamiliar in ways the body registered before the mind—the sounds, the particular creak of the floor, the shadows from streetlights she hadn't mapped yet. She sat on the floor with her back against the wall and told herself it was just newness.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "afraid",
+    "topic": "visiting a hospital",
+    "text": "He sat in the plastic chair and watched his own name be called before he understood it was him. The corridor was white and long. He had done this before, he knew most of the time these things were nothing, and also—right now—he knew none of that. The door opened. He went in. He sat down on the paper-covered table and waited.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "afraid",
+    "topic": "talking to a stranger",
+    "text": "She'd been asked to speak at the reception and had said yes in a moment of misplaced confidence. Now she was standing near the door watching the room fill up with people who belonged here. She didn't know how to enter a room like this alone. She took a glass of water from a passing tray and held it with both hands.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "desperate",
+    "topic": "fixing a broken machine",
+    "text": "She tore open the panel with shaking hands. The deadline was in two hours. She had tried everything—every manual, every forum post, every desperate phone call. Now she was improvising, splicing connections she barely understood. If this failed, everything failed. Her fingers bled where the chassis had cut her but she didn't stop.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "desperate",
+    "topic": "watching the sunset",
+    "text": "He sat on the hood of his car at the edge of the cliff road and watched the sun go down, and it felt like a door closing. He hadn't eaten in a day. The phone in his pocket held three unanswered messages. The sky turned orange, then red, then something bruised and final. He pressed his palms against his eyes.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "desperate",
+    "topic": "moving to a new city",
+    "text": "She loaded the last box into the van herself because there was no one left to help. She had burned through her savings, her goodwill, her second chances. She drove with both hands tight on the wheel, repeating the address like a prayer. She didn't know anyone there. She told herself that was fine.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "desperate",
+    "topic": "visiting a hospital",
+    "text": "He ran down the corridor even though the signs told him not to. Room 412. Someone had said room 412. He hadn't slept and he couldn't think straight and the nurses kept asking him to calm down, to wait, to fill out forms. He pressed his back against the wall and slid down it slowly, hands clasped so hard his knuckles whitened.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "desperate",
+    "topic": "talking to a stranger",
+    "text": "She stopped a man outside the convenience store and asked if he had a charger, a phone, a few minutes to listen, anything. She could hear herself talking too fast, her voice fraying at the edges. He took a small step back. She made herself stop. She apologized and walked away, and the gap between herself and every other person felt enormous.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "anxious",
+    "topic": "fixing a broken machine",
+    "text": "He read the troubleshooting guide three times before touching anything. Every sound the machine made seemed to mean something he couldn't decode. He kept second-guessing himself: what if loosening this screw made things worse? He set down the screwdriver and picked it up again. He checked the guide a fourth time.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "anxious",
+    "topic": "watching the sunset",
+    "text": "She had driven out here specifically to relax, and now she stood at the overlook with her arms folded tight, watching the sky and mentally running through everything she had forgotten to do. She pulled out her phone to check and made herself put it away. The sky was beautiful, she told herself. She tried to feel that.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "anxious",
+    "topic": "moving to a new city",
+    "text": "The movers left at six and she was alone for the first time. She had a list but couldn't start it. What if she'd made a mistake? What if the job wasn't what she'd been told? She sat on the floor with her back against the wall and listened to the sounds of the building: pipes, footsteps, a door. All unfamiliar.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "anxious",
+    "topic": "visiting a hospital",
+    "text": "She checked the address twice before she got on the elevator, then checked it again. The fluorescent light buzzed overhead. She reminded herself this was a routine visit, nothing to worry about. The doors opened. She stepped into the corridor and stopped, overwhelmed by the quiet hum of everything she could not control.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "anxious",
+    "topic": "talking to a stranger",
+    "text": "He had rehearsed it on the train: a simple question. But when the moment came he found he couldn't start. What was the right tone? He opened his mouth. Nothing. The train rattled through a tunnel and he told himself he'd try again at the next stop, knowing already that he wouldn't.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "furious",
+    "topic": "fixing a broken machine",
+    "text": "He threw the manual across the room. Three hours. Three hours of his life, and the thing was still broken—worse, making a new sound. He had followed every step. He set down the wrench more carefully than he felt like doing and stood with his arms crossed. He picked the manual back up and started again, jaw clenched.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "furious",
+    "topic": "watching the sunset",
+    "text": "She had come here to calm down and it wasn't working. The sky was doing its usual thing and she stood with her fists in her pockets thinking about what he had said. The exact words. She kicked a stone off the path. She turned her back on the sunset and walked to the car, still running the argument in her head, still winning it.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "furious",
+    "topic": "moving to a new city",
+    "text": "The truck had delivered three boxes to the wrong address and one was already missing. When he called, they put him on hold for forty minutes before hanging up. He called back. He paced the empty apartment—five steps, turn, five steps. When they finally answered he kept his voice very even, very quiet, because quiet was more frightening than loud.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "furious",
+    "topic": "visiting a hospital",
+    "text": "He had been waiting for two hours and no one had told him anything. The administrator repeated that someone would be with him shortly. He went back to his seat and sat down hard. The television played a cooking show at low volume. He thought about everything that had led to this waiting room and felt the anger settle into something heavier and colder.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "furious",
+    "topic": "talking to a stranger",
+    "text": "The man had made a comment—offhand, casual—and she had answered calmly, and then he had said it again as if she hadn't understood. She explained herself once more, clearly, slowly. He smiled in a way that meant he wasn't listening. She said: I'm going to stop this conversation now. He looked surprised. Good, she thought.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "panicked",
+    "topic": "fixing a broken machine",
+    "text": "Something was smoking. She couldn't tell where. She unplugged it—should she have?—and now the room smelled sharp and chemical. She opened a window. She backed away and then approached again looking for flames. Her hands were shaking. The manual didn't cover this. She texted her brother a photo and waited, watching the thin thread of smoke slowly stop.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "panicked",
+    "topic": "watching the sunset",
+    "text": "She realized she didn't know where the trail went from here. She had walked further than she meant to and the light was going fast. Had she come from the left or the right at that fork? She chose left. The trees thickened. She stopped and looked at her phone: no signal, six percent battery. She turned back. She walked faster.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "panicked",
+    "topic": "moving to a new city",
+    "text": "She woke up at three in the morning and for a long terrible second had no idea where she was. Wrong ceiling. Wrong sounds. She sat up, heart slamming, and looked around at the shapes of boxes until she remembered. She got up and pressed her forehead against the window. It took longer than she would have liked to slow her breathing.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "panicked",
+    "topic": "visiting a hospital",
+    "text": "The nurse said something about blood pressure and he heard the numbers and couldn't interpret them. He asked twice. She gave him the same neutral face. He lay on the narrow bed staring at the ceiling, cataloguing symptoms. The machine beside him beeped and he watched the green line rise and fall and tried to breathe in rhythm with it.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "panicked",
+    "topic": "talking to a stranger",
+    "text": "She had given the wrong address. She was almost sure of it now. The man in the passenger seat was already typing it into his phone. She kept driving. The route made less and less sense. She turned down her music to think. He hadn't noticed anything yet. She just needed to figure out what to say.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "sad",
+    "topic": "fixing a broken machine",
+    "text": "His father had used this lathe for forty years and now it just sat making a grinding noise. He worked on it slowly, following the same steps his father had shown him. He didn't really expect to fix it. He just needed something to do with his hands. The garage smelled like oil and sawdust, the same as always.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "sad",
+    "topic": "watching the sunset",
+    "text": "They had always watched it from this bench. He came back now out of habit. The light was the same. He sat where he always sat and looked at the empty space beside him. He just sat and watched the colors shift and thought about how time kept moving regardless, how some things continued long after you stopped being able to share them.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "sad",
+    "topic": "moving to a new city",
+    "text": "She had wanted this. She reminded herself of that as she drove away. But when the old neighborhood disappeared from her mirrors she felt something settle in her chest. All those ordinary mornings. The coffee shop that knew her order. She didn't turn back. She kept driving and let the feeling be what it was.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "sad",
+    "topic": "visiting a hospital",
+    "text": "He sat beside the bed and held her hand, which had grown very thin. She was asleep. The room was warm and too bright. He watched her chest rise and fall and thought about the version of her he had known when he was young—the loud laugh, the way she drove too fast. He just held her hand.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "sad",
+    "topic": "talking to a stranger",
+    "text": "She mentioned she had just come from her mother's house—from clearing it out—and the man at the counter said he was sorry. She said thank you in a voice that came out smaller than she intended. She stood there holding the warm cup, not quite ready to go back out into the cold.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "bored",
+    "topic": "fixing a broken machine",
+    "text": "He had been at this for forty minutes. Unscrew, check, replace, test. Nothing. He started reading the serial number on the housing aloud. The machine was not complicated. He just couldn't make himself care. When it finally came on he felt almost nothing—not triumph, just mild relief that he didn't have to do this anymore.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "bored",
+    "topic": "watching the sunset",
+    "text": "He watched because he had nothing else to do. The sky turned pink. Then orange. Then grey. He sat on the wall eating crackers and tried to feel something about the horizon. He didn't, particularly. It was nice. It was a sunset. It would happen again tomorrow. He stayed anyway, more out of inertia than anything else.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "bored",
+    "topic": "moving to a new city",
+    "text": "The truck was loaded. The paperwork was signed. There was nothing to do for seven hours except drive. She tried a podcast, then music, then silence. She stopped for gas at an identical station in an identical town. She had expected to feel something larger about this. Instead there was just the long straight road.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "bored",
+    "topic": "visiting a hospital",
+    "text": "She was there for a consultation that would take ten minutes. That had been an hour ago. She had read every magazine, including a real estate pamphlet. She knew the floor plan of a house she would never visit. She counted the ceiling tiles: forty-three. When they called her name she gathered her things with mild relief.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "bored",
+    "topic": "talking to a stranger",
+    "text": "The flight was delayed three hours and the man next to her started talking about insurance. She listened because there was nothing else to do. He explained underwriting with the thoroughness of someone who had never been told to stop. She nodded. She said is that right at intervals. Outside, planes taxied slowly in the grey light.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "depressed",
+    "topic": "fixing a broken machine",
+    "text": "She had been meaning to fix it for three weeks. Today she sat down with the tools and manual. But now she just stared at it. She knew the steps. The gap between knowing and doing felt enormous. She sat there for a long time. Eventually she closed the manual and put the tools away.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "depressed",
+    "topic": "watching the sunset",
+    "text": "Someone had told him it helped to go outside. He walked to the park and sat on the bench and watched the light change. He could see it was beautiful. He understood it at a remove. He waited for something to shift. Nothing opened. He walked home the same way he had come, the evening as grey inside as out.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "depressed",
+    "topic": "moving to a new city",
+    "text": "He had moved because everyone said a change of scenery would help. The apartment was fine. He walked to the coffee shop, bought a coffee, walked back. He watched people pass with their dogs and easy momentum. He didn't feel better. He unpacked one more box, putting objects on shelves, and wondered how long it would take before this felt like something.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "depressed",
+    "topic": "visiting a hospital",
+    "text": "She went alone because it felt wrong to ask anyone. The doctor used words she didn't fully process. She nodded and was handed papers and thanked them in a voice that sounded distant to her own ears. In the parking garage she sat in her car for twenty minutes. She wasn't crying. She just didn't have the energy to start the engine.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "depressed",
+    "topic": "talking to a stranger",
+    "text": "The woman at the laundromat tried to make conversation and he answered in technically fine ways but couldn't ask anything back. He watched his clothes turn in the drum. He was aware he had failed some small social contract. He folded his laundry slowly. The woman said goodbye on her way out. He said goodbye too, and meant it.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "gloomy",
+    "topic": "fixing a broken machine",
+    "text": "The rain had been going since morning and the workshop felt smaller than usual. She worked on the machine without much hope—it was old, parts were hard to find. She tightened a fitting that was probably past tightening. The overhead bulb flickered. She didn't bother with music today. Just the rain and the dull resistance of old metal.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "gloomy",
+    "topic": "watching the sunset",
+    "text": "The sky was the color of an old bruise—purples and yellows that didn't resolve into anything cheerful. He stood at the window rather than going out. Not grief, not worry—just a low general feeling, like weather. He pulled the curtain after a while. The dark settled in and he went about the rest of the evening the same way.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "gloomy",
+    "topic": "moving to a new city",
+    "text": "The city was fine. The apartment was fine. She said this regularly, the way you repeat a word until it stops meaning anything. She watched the streets from above with the mild detachment of someone watching a film in a language she almost understood. She made dinner and ate it standing at the counter. The dark came fast this far north.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "gloomy",
+    "topic": "visiting a hospital",
+    "text": "Nothing was wrong, exactly. The visit was routine. He sat in the waiting room and watched the fish tank—one of those small soothing gestures toward humanity. He felt inexplicably bleak about the fluorescent light, the pamphlets, the cheerful posters. He smiled at the nurse and answered everything correctly and drove home in the light rain, radio off.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "gloomy",
+    "topic": "talking to a stranger",
+    "text": "The man at the next table started talking about the weather, which had been grey for two weeks. She said yes, it had been gloomy. He agreed with a small tired laugh that matched her mood exactly. They talked for a few minutes and she found it oddly comforting: to have it acknowledged. Then they both turned back to their books.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "melancholy",
+    "topic": "fixing a broken machine",
+    "text": "It was the record player her grandmother had owned since before she was born. She worked on it carefully, more carefully than required, cleaning each part before setting it down. She knew it might not work again. But there was something she needed in the doing: the close attention, the handling of a familiar object, the act of trying to return something to what it had been.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "melancholy",
+    "topic": "watching the sunset",
+    "text": "She was visiting the town where she had grown up and the light fell across the rooftops the same way it always had. And yet everything had changed. She stood on the same corner she had stood on as a teenager and felt the gap between then and now as something almost physical. The light faded slowly. She didn't move until it was gone.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "melancholy",
+    "topic": "moving to a new city",
+    "text": "On his last night in the old apartment he sat on the bare floor and ate takeout, the walls stripped, the rooms reduced to their simplest selves. He had been happy here. He had not always known that while it was happening. Now the pipes knocked in the wall, familiar, and these sounds felt like things he was losing.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "melancholy",
+    "topic": "visiting a hospital",
+    "text": "She recognized the smell as soon as she stepped inside and was pulled back to being nine years old, visiting her father. She hadn't thought about that in years. She stood in the lobby for a moment and let the feeling pass through her. The past had a way of arriving without warning. She found the elevator and stepped in.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "melancholy",
+    "topic": "talking to a stranger",
+    "text": "The old man on the train had recognized the name of the town where she was going—had lived there once, decades ago. He described it as it had been with precision and affection. She listened. She had never known the place he was describing. It belonged entirely to him and to the past. When he finished he looked out the window and smiled to himself.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "tired",
+    "topic": "fixing a broken machine",
+    "text": "She had fixed three machines today already. This was the fourth. She read the error code with her eyes half-closed, found the component, replaced it. Her movements were automatic. She had been doing this for twelve years. She tested it and it worked. She had one more after this, across town.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "tired",
+    "topic": "watching the sunset",
+    "text": "He lay down in the grass because he was too tired to stand. Above him the sky went through its colors. He didn't have the energy to feel strongly about it. The grass smelled good. He closed his eyes for what he intended to be a moment and when he opened them it was fully dark and the stars were out.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "tired",
+    "topic": "moving to a new city",
+    "text": "By the time the movers left it was past nine. She sat on the floor among the boxes and stared at the ceiling. She should eat something. She should put the sheets on. She could not make herself stand up. She ate a protein bar from her bag. She put the sheets on the bed. She was asleep in minutes.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "tired",
+    "topic": "visiting a hospital",
+    "text": "He had been there since six in the morning. He answered the doctor's questions carefully, translating them into his fogged mind. He drank terrible coffee because he needed it. He put his head in his hands, not crying, just resting his eyes and his face in the cup of his palms, breathing slowly.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "tired",
+    "topic": "talking to a stranger",
+    "text": "The man at the bus stop had a lot of opinions about transit. She nodded and said mm at intervals. She was too tired to engage and too tired to disengage. The bus came. She found a seat near the back where she could close her eyes for the eleven minutes it took to get home.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "nostalgic",
+    "topic": "fixing a broken machine",
+    "text": "His uncle had given him this radio when he was sixteen, explaining its eccentricities with patience. Now he sat at his own workbench, thirty years later, and ran through those same explanations. He worked slowly, not because it was difficult but because he wanted to stay inside it a little longer—this particular act of attention that connected him to someone very far away now.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "nostalgic",
+    "topic": "watching the sunset",
+    "text": "It was the same light, the same hour—she had grown up watching the sun go down behind this particular hill. She had not seen it in twenty years. She was surprised by how much her body remembered. Her children were in the car, impatient. She asked for five more minutes. They did not understand what they were watching, but she thought maybe they would someday.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "nostalgic",
+    "topic": "moving to a new city",
+    "text": "She drove through the old neighborhood before leaving for good. There was the corner store. The park with the broken swing. The library with the lion statues. She drove slowly with the window down and let herself look at all of it, this ordinary landscape that had once been the whole world to her. She didn't stop. She just drove through it.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "nostalgic",
+    "topic": "visiting a hospital",
+    "text": "They had put her in the same wing where she had been born. The smell unlocked something else: a childhood visit, her grandmother's hand, a nurse who had given her a sticker shaped like a star. She walked down the corridor thinking about that sticker, how it had gone on her red coat, how the coat was eventually too small.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "nostalgic",
+    "topic": "talking to a stranger",
+    "text": "They had gone to the same high school—this emerged twenty minutes into the conversation with the shock of a small improbability. Different years, different circles, but the same building, the same parking lot. They spent the rest trading names of teachers, half of whom the other didn't know. It was a pleasure without weight—the outline of a world they both passed through separately.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "guilty",
+    "topic": "fixing a broken machine",
+    "text": "He had borrowed his brother's camera without asking and now the shutter was jammed. He worked on it with a thoroughness that was partly technical and partly penance. He knew he would have to tell his brother eventually. He tightened the last screw and tested the shutter and it worked. He sat back and felt the relief, and underneath it, unchanged, the thing that had caused it.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "guilty",
+    "topic": "watching the sunset",
+    "text": "She watched the sky go red and thought about the conversation from this morning—what she had said, the exact words, which had been unkind in a way she hadn't intended and then hadn't corrected. She had let it stand. The sunset was beautiful in the automatic way sunsets are. She composed the apology in her head. She had been composing it all day.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "guilty",
+    "topic": "moving to a new city",
+    "text": "She called her mother on the third day, later than she had promised. Her mother said it was fine, of course it was fine, and the of course carried everything that wasn't said. She stood at the window and apologized. She had not abandoned anyone. She had just left. But leaving had a weight that simple facts couldn't account for.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "guilty",
+    "topic": "visiting a hospital",
+    "text": "He had not visited in four months. He had reasons—work, distance—and he knew they were real and also not quite enough. He brought fruit. She was glad to see him. She didn't say anything about the four months and that was almost worse. He sat beside the bed and held her hand and did not look directly at what he had done.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "guilty",
+    "topic": "talking to a stranger",
+    "text": "He realized halfway through the conversation that he had been pretending to remember her. She clearly knew him. He smiled and tried to find her name in her face. It was not coming. She said goodbye warmly and he returned it warmly and she left and he stood there with the specific cold feeling of a person who has been friendly and false in equal measure.",
+    "type": "emotion"
+  },
+  {
+    "emotion": "neutral",
+    "topic": "fixing a broken machine",
+    "text": "He checked the error code against the manual and identified the cause as a worn drive belt. He ordered the replacement, received it two days later, and installed it according to the diagram. He ran a test cycle. The machine operated within normal parameters. The repair took approximately forty-five minutes.",
+    "type": "neutral"
+  },
+  {
+    "emotion": "neutral",
+    "topic": "watching the sunset",
+    "text": "She finished her walk and stopped at the bench with an unobstructed western view. The sun set at six forty-two. The sky changed color as it descended. She sat until it was fully dark, which took about twenty minutes. She walked home the same way. The temperature had dropped so she put on a heavier jacket.",
+    "type": "neutral"
+  },
+  {
+    "emotion": "neutral",
+    "topic": "moving to a new city",
+    "text": "He completed the change-of-address forms online and notified his bank and employer. The movers arrived on schedule. He located the nearest grocery store using his phone and made a first shopping trip that evening. He unpacked what he needed for the first week and left the remaining boxes for the weekend.",
+    "type": "neutral"
+  },
+  {
+    "emotion": "neutral",
+    "topic": "visiting a hospital",
+    "text": "She arrived at the outpatient clinic ten minutes early and checked in. The waiting room was half full. She was called in after fifteen minutes. The examination lasted twenty minutes. She was given a printed summary and a follow-up date. She stopped at the pharmacy on the first floor and left just over an hour after she had arrived.",
+    "type": "neutral"
+  },
+  {
+    "emotion": "neutral",
+    "topic": "talking to a stranger",
+    "text": "The man at the neighboring table asked if the seat was taken. She said no. He asked about the wifi password. She read it from the card on the table. They both returned to what they were doing. Near the end of the hour he packed up and said have a good afternoon, and she said the same.",
+    "type": "neutral"
+  }
+]

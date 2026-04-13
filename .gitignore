@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.npz
+data/batch*.json
+data/emotion_stories.json
+.venv/
